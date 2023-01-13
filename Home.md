@@ -1,1 +1,1 @@
-Welcome to the FreeProxyTor wiki!
+![](https://imgur.com/ByyGK9D.png)
